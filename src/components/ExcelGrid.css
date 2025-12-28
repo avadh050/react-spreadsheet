@@ -1,0 +1,75 @@
+.excel-grid-container {
+  width: 100%;
+  height: calc(100vh - 100px); /* Account for header */
+  overflow: hidden;
+}
+
+.excel-grid {
+  width: 100%;
+  height: 100%;
+  font-family: 'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Google Sheets-like styling */
+.ag-theme-alpine {
+  --ag-header-background-color: #f8f9fa;
+  --ag-header-foreground-color: #202124;
+  --ag-border-color: #dadce0;
+  --ag-row-border-color: #e8eaed;
+  --ag-background-color: #ffffff;
+  --ag-odd-row-background-color: #ffffff;
+  --ag-row-hover-color: #f1f3f4;
+  --ag-font-size: 13px;
+  --ag-font-family: 'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Row number column styling */
+.row-number-header {
+  background-color: #f8f9fa !important;
+  border-right: 1px solid #dadce0 !important;
+  font-weight: 500;
+}
+
+/* Cell styling */
+.ag-theme-alpine .ag-cell {
+  padding: 4px 8px;
+  line-height: 20px;
+  border-right: 1px solid #e8eaed;
+  border-bottom: 1px solid #e8eaed;
+  display: flex;
+  align-items: center;
+}
+
+/* Header styling */
+.ag-theme-alpine .ag-header-cell {
+  background-color: #f8f9fa;
+  border-right: 1px solid #dadce0;
+  border-bottom: 2px solid #dadce0;
+  font-weight: 500;
+  color: #202124;
+}
+
+.ag-theme-alpine .ag-header-cell:hover {
+  background-color: #f1f3f4;
+}
+
+/* Scrollbar styling (Google Sheets-like) */
+.ag-theme-alpine .ag-body-horizontal-scroll {
+  background-color: #f8f9fa;
+}
+
+.ag-theme-alpine .ag-body-vertical-scroll {
+  background-color: #f8f9fa;
+}
+
+/* Selection styling */
+.ag-theme-alpine .ag-row-selected {
+  background-color: #e8f0fe !important;
+}
+
+/* Focus cell styling */
+.ag-theme-alpine .ag-cell-focus {
+  border: 2px solid #1a73e8 !important;
+  outline: none;
+}
+

@@ -1,0 +1,64 @@
+.sheet-tabs-container {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #ffffff;
+  border-top: 1px solid #dadce0;
+  padding: 0 1rem;
+  overflow-x: auto;
+  z-index: 100;
+}
+
+.sheet-tabs {
+  display: flex;
+  gap: 0;
+  min-width: fit-content;
+}
+
+.sheet-tab {
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: transparent;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: #5f6368;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.sheet-tab:hover {
+  background-color: #f1f3f4;
+  color: #202124;
+}
+
+.sheet-tab.active {
+  color: #1a73e8;
+  border-bottom-color: #1a73e8;
+  font-weight: 500;
+}
+
+.sheet-tab.active:hover {
+  background-color: #e8f0fe;
+}
+
+/* Scrollbar styling for sheet tabs */
+.sheet-tabs-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.sheet-tabs-container::-webkit-scrollbar-track {
+  background: #f1f3f4;
+}
+
+.sheet-tabs-container::-webkit-scrollbar-thumb {
+  background: #dadce0;
+  border-radius: 4px;
+}
+
+.sheet-tabs-container::-webkit-scrollbar-thumb:hover {
+  background: #bdc1c6;
+}
+
